@@ -1,0 +1,9 @@
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: etudiant
+data:
+  MATRICULE: "441262923"
+  NOM_COMPLET: "Precieux FASSINOU"
+  COULEUR: "seagreen"
