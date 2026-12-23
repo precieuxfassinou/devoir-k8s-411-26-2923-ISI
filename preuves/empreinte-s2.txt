@@ -1,0 +1,9 @@
+matricule  : 441262923
+empreinte  : n° 2
+date (UTC) : 2026-12-23 20:18:55
+machine    : PRECIEUX — MINGW64_NT-10.0-26300 3.6.12-facc99ac.x86_64
+contexte   : docker-desktop
+namespace  : ex-441262923 (uid 351ed6ab-44b2-4efe-9d3d-86e91d0c6fe1)
+nœuds      : docker-desktop=192.168.65.3 uid=5067cde5-f67b-431e-8635-51f7ce04fc47 créé=2026-06-22T18:59:49Z 
+kubelet    : v1.34.1
+EMPREINTE  : 0e500576e67f

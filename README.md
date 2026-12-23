@@ -1,12 +1,12 @@
 # Devoir Kubernetes — DevOps avancé (M2 / Ingénieur 2, ISI Dakar)
 
-| Champ | À compléter |
-|---|---|
-| Nom et prénom | |
-| Matricule | |
-| Cluster utilisé | Rancher Desktop / Docker Desktop |
-| Empreinte n° 1 (début) | |
-| Empreinte n° 2 (après reconstruction) | |
+| Champ                                   | À compléter                    |
+| --------------------------------------- | -------------------------------- |
+| Nom et prénom                          | Précieux FASSINOU               |
+| Matricule                               | 411-26-2923-ISI                  |
+| Cluster utilisé                        | Rancher Desktop / Docker Desktop |
+| Empreinte n° 1 (début)                | ce4c8ba557cb                     |
+| Empreinte n° 2 (après reconstruction) | 0e500576e67f                     |
 
 > Le sujet complet (consignes, exercices, barème) est fourni par l'enseignant.
 > Ce dépôt contient les scripts dont vous avez besoin. **Ne modifiez pas `scripts/`.**
@@ -39,12 +39,12 @@ Vous pouvez commiter depuis le journal. À la fin, tapez `exit` pour fermer le j
 
 ## Organisation du dépôt
 
-| Dossier | Contenu |
-|---|---|
-| `scripts/` | scripts fournis (paramètres, préparation, empreinte, panne) |
-| `k8s/` | **vos** manifestes, un fichier par exercice, préfixés : `00-`, `01-`, `02-`, `10-`, `20-`, `30-`, `40-`, `41-`, `50-`, `60-` |
-| `preuves/` | journaux `session-*.log`, `empreinte-s*.txt`, `charge.log`, `chronologie.md` |
-| `rapport/` | `rapport-<matricule>.pdf` (captures + réponses) |
+| Dossier      | Contenu                                                                                                                                                  |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `scripts/` | scripts fournis (paramètres, préparation, empreinte, panne)                                                                                            |
+| `k8s/`     | **vos** manifestes, un fichier par exercice, préfixés : `00-`, `01-`, `02-`, `10-`, `20-`, `30-`, `40-`, `41-`, `50-`, `60-` |
+| `preuves/` | journaux `session-*.log`, `empreinte-s*.txt`, `charge.log`, `chronologie.md`                                                                     |
+| `rapport/` | `rapport-<matricule>.pdf` (captures + réponses)                                                                                                       |
 
 ## Règles de commit
 
