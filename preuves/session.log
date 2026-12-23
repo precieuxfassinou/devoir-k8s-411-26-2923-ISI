@@ -1,0 +1,599 @@
+Script started on 2026-12-23 19:57:13+00:00 [TERM="xterm-256color" TTY="/dev/pty0" COLUMNS="100" LINES="27"]
+[6n[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[?2004h]0;SDK-UCRT64:/c/Users/preci/Desktop/devoir-k8s-411-26-2923-ISI
+[32mpreci@PRECIEUX [35mUCRT64 [33m~/Desktop/devoir-k8s-411-26-2923-ISI[36m (develop)[0m
+$ source scripts/p[?5h[?5larams.sh 441-2629[K[K-2923-ISI
+[?2004lMatricule invalide : chiffres uniquement
+[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[?2004h]0;SDK-UCRT64:/c/Users/preci/Desktop/devoir-k8s-411-26-2923-ISI
+[32mpreci@PRECIEUX [35mUCRT64 [33m~/Desktop/devoir-k8s-411-26-2923-ISI[36m (develop)[0m
+$ source scripts/params.sh 441-26-2923-ISI[K[K[K[K
+[?2004lMatricule invalide : chiffres uniquement
+[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[?2004h]0;SDK-UCRT64:/c/Users/preci/Desktop/devoir-k8s-411-26-2923-ISI
+[32mpreci@PRECIEUX [35mUCRT64 [33m~/Desktop/devoir-k8s-411-26-2923-ISI[36m (develop)[0m
+$ source scripts/params.sh 441-26-2923[1P[1P
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l==== Paramètres personnels — matricule 441262923 ====
+Namespace .............. ex-441262923
+Réplicas de l'API ...... 4
+Limite mémoire API ..... 160Mi
+NodePort front ......... 30523
+NodePort Adminer ....... 31523
+Base PostgreSQL ........ isi_441262923
+Couleur du front ....... seagreen
+Nœud ................... docker-desktop
+Accès aux NodePorts .... http://127.0.0.1:<port>
+[?2004h[20:00:18 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ /[K./scripts/setup-cluster.sh 
+[?2004l== Contexte et nœuds
+[6n[?1004h[m[?25hdocker-desktop
+[?9001l[?1004l[6n[?1004h[m[?25hNAME             STATUS   ROLES           AGE    VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE    
+[H
+[26;100H      KERNEL-VERSION                      CONTAINER-RUNTIME
+docker-desktop   Ready    control-plane   184d   v1.34.1   192.168.65.3   <none>        Docker Deskt
+[H
+[26;100Htop   6.18.58.1-microsoft-standard-WSL2   docker://29.10.1
+[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25hNAME                 PROVISIONER          RECLAIMPOLICY   VOLUMEBINDINGMODE   ALLOWVOLUMEEXPANSION  
+[H
+[26;100H  AGE
+hostpath (default)   docker.io/hostpath   Delete          Immediate           false                 [H
+[27;118H
+ 184d
+[?9001l[?1004l[6n[?1004h[m[?25hNAME             READY   UP-TO-DATE   AVAILABLE   AGE
+metrics-server   1/1     1            1           28d
+[?9001l[?1004lCluster prêt. metrics-server peut mettre 1 à 2 minutes avant de fournir des mesures.
+[?2004h[20:00:46 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl.exe [K[K[K[K[K[Kl apply è[K-f ks[?5h[?5l[K8s/n[?5h[?5l[K00-namespace.yaml [K
+[?2004l[6n[?1004h[m[?25herror: error validating "k8s/00-namespace.yaml": error validating data: apiVersion not set; if you c
+[H
+[26;100Hchoose to ignore these errors, turn validation off with --validate=false
+[?9001l[?1004l[?2004h[20:05:49 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl apply -f k8s/00-namespace.yaml
+[?2004l[6n[?1004h[m[?25herror: error validating "k8s/00-namespace.yaml": error validating data: apiVersion not set; if you c
+[H
+[26;100Hchoose to ignore these errors, turn validation off with --validate=false
+[?9001l[?1004l[?2004h[20:06:28 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl apply -f k8s/00-namespace.yaml
+[?2004l[6n[?1004h[m[?25hnamespace/devoir-kubernates created
+[?9001l[?1004l[?2004h[20:06:49 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004lCréez d’abord votre namespace (k8s/00-namespace.yaml)
+[?2004h[20:07:49 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004lCréez d’abord votre namespace (k8s/00-namespace.yaml)
+[?2004h[20:08:03 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./scripts/empreinte.sh 1kubectl apply -f k8s/00-namespace.yaml[11P./scripts/setup-cluster.sh source scripts/params.sh 441262923[2@-26-[C[C[C[C[2P26[C[C[C[C[7P./scripts/setup-cluster.sh kubectl apply -f k8s/00-namespace.yaml[14P./scripts/empreinte.sh 1[K[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5ltouch k8s/00-namespace.yaml 
+[?2004l[?2004h[20:08:42 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ touch k8s/00-namespace.yaml [4P./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004lCréez d’abord votre namespace (k8s/00-namespace.yaml)
+[?2004h[20:08:52 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ k[?5h[?5lubectl.exe u[?5h[?5lub[K[K[K[K[K[K[K[K get ba[K[Kname[?5h[?5lspaces
+[?2004l[6n[?1004h[m[?25hNAME                STATUS   AGE
+default             Active   184d
+devoir-kubernates   Active   3m10s
+kube-node-lease     Active   184d
+kube-public         Active   184d
+kube-system         Active   184d
+observability       Active   183d
+[?9001l[?1004l[?2004h[20:09:59 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ echo "*[K$NS"
+[?2004lex-441262923
+[?2004h[20:10:36 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ echo "$NS"kubectl get namespaces./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004lCréez d’abord votre namespace (k8s/00-namespace.yaml)
+[?2004h[20:10:48 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ cat scripts/params.sh 
+[?2004l#!/usr/bin/env bash
+# Usage (dans chaque nouveau terminal bash) :   source scripts/params.sh <matricule>
+# Calcule vos paramètres personnels. Ne modifiez pas ce fichier.
+if [ -z "${BASH_VERSION:-}" ]; then
+  echo "Lancez d’abord bash (macOS : tapez « bash »), puis recommencez."; return 1 2>/dev/null || exit 1
+fi
+if [ -z "${1:-}" ] && [ -z "${MATRICULE:-}" ]; then
+  echo "Usage : source scripts/params.sh <matricule>"; return 1 2>/dev/null || exit 1
+fi
+export MATRICULE="${1:-$MATRICULE}"
+if ! [[ "$MATRICULE" =~ ^[0-9]{4,}$ ]]; then
+  echo "Matricule invalide : chiffres uniquement"; return 1 2>/dev/null || exit 1
+fi
+N=$((10#${MATRICULE: -3}))
+COULEURS=(steelblue teal darkorange seagreen slateblue)
+export NS="ex-${MATRICULE}"
+export API_REPLICAS=$((2 + N % 3))
+export API_MEM_LIMIT="$((64 + 32 * (N % 4)))Mi"
+export NODEPORT_FRONT=$((30100 + N % 500))
+export NODEPORT_ADMINER=$((NODEPORT_FRONT + 1000))
+export DB_NAME="isi_${MATRICULE}"
+export COULEUR="${COULEURS[$((N % 5))]}"
+export PANNE=$((N % 4))
+export NODE_IP=127.0.0.1   # Rancher Desktop et Docker Desktop publient les NodePorts en local
+export NOEUD="$(kubectl get nodes -o jsonpath='{.items[0].metadata.name}' 2>/dev/null)"
+export PS1="[\t ${MATRICULE}@\h \W]\$ "
+alias k=kubectl
+kubectl config set-context --current --namespace="$NS" >/dev/null 2>&1 || true
+cat <<FIN
+==== Paramètres personnels — matricule $MATRICULE ====
+Namespace .............. $NS
+Réplicas de l'API ...... $API_REPLICAS
+Limite mémoire API ..... $API_MEM_LIMIT
+NodePort front ......... $NODEPORT_FRONT
+NodePort Adminer ....... $NODEPORT_ADMINER
+Base PostgreSQL ........ $DB_NAME
+Couleur du front ....... $COULEUR
+Nœud ................... $NOEUD
+Accès aux NodePorts .... http://$NODE_IP:<port>
+FIN
+[?2004h[20:11:16 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [K[20:11:16 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [K[20:11:16 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ clear[K[K[K[K[K[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5lcat scripts/params.sh ./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004lCréez d’abord votre namespace (k8s/00-namespace.yaml)
+[?2004h[20:13:06 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./scripts/empreinte.sh 1[2Pcat scripts/params.sh ./scripts/empreinte.sh 1[2Pcat scripts/params.sh ./scripts/empreinte.sh 1[K[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004lCréez d’abord votre namespace (k8s/00-namespace.yaml)
+[?2004h[20:14:32 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25hCréez d’abord votre namespace (k8s/00-namespace.yaml)
+[?9001l[?1004l[?2004h[20:14:43 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./scripts/empreinte.sh 1[2Pcat scripts/params.sh ./scripts/empreinte.sh 1[14Pecho "$NS"kubectl get namespaces./scripts/empreinte.sh 1touch k8s/00-namespace.yaml 
+[?2004l[?2004h[20:14:47 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ touch k8s/00-namespace.yaml [4P./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004lCréez d’abord votre namespace (k8s/00-namespace.yaml)
+[?2004h[20:14:49 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./scripts/empreinte.sh 1touch k8s/00-namespace.yaml [4P./scripts/empreinte.sh 1[2Pcat scripts/params.sh ./scripts/empreinte.sh 1[14Pecho "$NS"kubectl get namespaces./scripts/empreinte.sh 1touch k8s/00-namespace.yaml [4P./scripts/empreinte.sh 1kubectl apply -f k8s/00-namespace.yaml
+[?2004l[6n[?1004h[m[?25hnamespace/ex-441262923 created
+[?9001l[?1004l[?2004h[20:15:40 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl apply -f k8s/00-namespace.yaml[14P./scripts/empreinte.sh 1touch k8s/00-namespace.yaml [4P./scripts/empreinte.sh 1
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?1004l[6n[?1004h[m[?25h[?1004l[6n[?1004h[m[?25h[?9001l[?1004lmatricule  : 441262923
+empreinte  : n° 1
+date (UTC) : 2026-12-23 20:15:46
+machine    : PRECIEUX — MINGW64_NT-10.0-26300 3.6.12-facc99ac.x86_64
+[6n[?1004h[m[?25h[?9001l[?1004lcontexte   : docker-desktop
+namespace  : ex-441262923 (uid 3900f30f-144e-422d-bfc6-1888d3f4aae1)
+nœuds      : docker-desktop=192.168.65.3 uid=5067cde5-f67b-431e-8635-51f7ce04fc47 créé=2026-06-22T18:59:49Z 
+kubelet    : v1.34.1
+EMPREINTE  : ce4c8ba557cb
+[?2004h[20:15:47 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ git [7mt add -A && git commit -m "ex0 : démar[27m[7mr[27m[7mage" && git push[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ct add -A && git commit -m "ex0 : démarrage" && git push[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cadd -A && git commit -m "ex0 : démar
+[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cadd -A && git commit -m "ex0 : démarrag[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cadd -A && git commit -m "ex0 : démarrage[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C add -A && git commit -m "ex0 : démarrag[1@e[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+
+[?2004l[6n[?1004h[m[?25hwarning: in the working copy of 'preuves/empreinte-s1.txt', LF will be replaced by CRLF the next tim
+[H
+[26;100Hme Git touches it
+[?9001l[?1004l[6n[?1004h[m[?25h[develop ba2ce39] ex0 : démarrage
+ 3 files changed, 16 insertions(+)
+ create mode 100644 k8s/00-namespace.yaml
+ create mode 100644 preuves/empreinte-s1.txt
+ create mode 100644 preuves/session.log
+[?9001l[?1004l[6n[?1004h[m[?25hEnumerating objects: 9, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (6/6), done.
+Writing objects:  83% (5/6)Writing objects: 100% (6/6), 913 bytes | 182.00 KiB/s, done.
+Total 6 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1)[Kremote: Resolving deltas: 100% (1/1), completed with 1 local object.[K
+To https://github.com/precieuxfassinou/devoir-k8s-411-26-2923-ISI.git
+   c532ac5..ba2ce39  develop -> develop
+[?9001l[?1004l[?2004h[20:16:26 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl delete ns $NS --wait[27mkubectl delete ns $NS --wait
+[?2004l[6n[?1004h[m[?25hnamespace "ex-441262923" deleted
+[?9001l[?1004l[?2004h[20:17:10 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl apply -f k8s/00-namespace.yaml && [27m[7mb[27m[7mash k8s/02-secret.sh[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl apply -f k8s/00-namespace.yaml && bash k8s/02-secret.sh
+[?2004l[6n[?1004h[m[?25hnamespace/ex-441262923 created
+[?9001l[?1004lbash: k8s/02-secret.sh: No such file or directory
+[?2004h[20:18:40 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl apply -f k8s/ && ./scripts/emprein[27m[7mt[27m[7me.sh 2[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl apply -f k8s/ && ./scripts/empreinte.sh 2
+[?2004l[6n[?1004h[m[?25hnamespace/ex-441262923 unchanged
+[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004lmatricule  : 441262923
+empreinte  : n° 2
+date (UTC) : 2026-12-23 20:18:55
+machine    : PRECIEUX — MINGW64_NT-10.0-26300 3.6.12-facc99ac.x86_64
+[6n[?1004h[m[?25hcontexte   : docker-desktop
+[?9001l[?1004lnamespace  : ex-441262923 (uid 351ed6ab-44b2-4efe-9d3d-86e91d0c6fe1)
+nœuds      : docker-desktop=192.168.65.3 uid=5067cde5-f67b-431e-8635-51f7ce04fc47 créé=2026-06-22T18:59:49Z 
+kubelet    : v1.34.1
+EMPREINTE  : 0e500576e67f
+[?2004h[20:18:56 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ source scripts/pa[?5h[?5lrams.sh 44[?5h[?5l[K[20:18:56 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ source scripts/params.sh 44[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5lkubectl apply -f k8s/ && ./scripts/empreinte.sh 200-namespace.yaml && bash k8s/02-secret.sh[35Pdelete ns $NS --waitgit add -A && git commit -m "ex0 : démarrage" && git push[33P./scripts/empreinte.sh 1kubectl apply -f k8s/00-namespace.yaml[14P./scripts/empreinte.sh 1touch k8s/00-namespace.yaml [4P./scripts/empreinte.sh 1[2Pcat scripts/params.sh ./scripts/empreinte.sh 1[14Pecho "$NS"kubectl get namespaces./scripts/empreinte.sh 1touch k8s/00-namespace.yaml [4P./scripts/empreinte.sh 1kubectl apply -f k8s/00-namespace.yaml[11P./scripts/setup-cluster.sh source scripts/params.sh 441262923
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l==== Paramètres personnels — matricule 441262923 ====
+Namespace .............. ex-441262923
+Réplicas de l'API ...... 4
+Limite mémoire API ..... 160Mi
+NodePort front ......... 30523
+NodePort Adminer ....... 31523
+Base PostgreSQL ........ isi_441262923
+Couleur du front ....... seagreen
+Nœud ................... docker-desktop
+Accès aux NodePorts .... http://127.0.0.1:<port>
+[?2004h[20:24:07 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [K[20:24:07 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [K[20:24:07 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl.exe [K[K[K[K[K get[?5h[?5l nodes -o wide
+[?2004l[6n[?1004h[m[?25hNAME             STATUS   ROLES           AGE    VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE    
+[H
+[32;100H      KERNEL-VERSION                      CONTAINER-RUNTIME
+docker-desktop   Ready    control-plane   184d   v1.34.1   192.168.65.3   <none>        Docker Deskt
+[H
+[32;100Htop   6.18.58.1-microsoft-standard-WSL2   docker://29.10.1
+[?9001l[?1004l[?2004h[20:24:43 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get[27m
+[7mall[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get
+all
+[?2004l[6n[?1004h[m[?25hYou must specify the type of resource to get. Use "kubectl api-resources" for a complete list of sup
+[H
+[32;100Hpported resources.
+
+error: Required resource not specified.
+Use "kubectl explain <resource>" for a detailed description of that resource (e.g. kubectl explain p
+[H
+[32;100Hpods).
+See 'kubectl get -h' for help and examples
+[?9001l[?1004lbash: all: command not found
+[?2004h[20:28:24 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [?5h[?5lallkubectl get all
+[?2004l[6n[?1004h[m[?25hNo resources found in ex-441262923 namespace.
+[?9001l[?1004l[?2004h[20:28:31 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ^[[200~echo "$COULEUR"[?5h[?5l~[K[C[1P[1P[1P[1P[1P[2P[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l
+[?2004lseagreen
+[?2004h[20:33:56 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ^C[?2004l[?2004h[?2004l
+[?2004h[20:34:00 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mchmod +x k8s/02-secret.sh[27mchmod +x k8s/02-secret.sh
+[?2004l[?2004h[20:35:04 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7msource scripts/params.sh 441262923[27msource scripts/params.sh 441262923
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l==== Paramètres personnels — matricule 441262923 ====
+Namespace .............. ex-441262923
+Réplicas de l'API ...... 4
+Limite mémoire API ..... 160Mi
+NodePort front ......... 30523
+NodePort Adminer ....... 31523
+Base PostgreSQL ........ isi_441262923
+Couleur du front ....... seagreen
+Nœud ................... docker-desktop
+Accès aux NodePorts .... http://127.0.0.1:<port>
+[?2004h[20:35:36 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl apply -f k8s/01-quota.yaml[27mkubectl apply -f k8s/01-quota.yaml
+[?2004l[6n[?1004h[m[?25hlimitrange/etudiant-limits created
+[?9001l[?1004l[?2004h[20:36:02 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl apply -f k8s/02-config.yaml[27mkubectl apply -f k8s/02-config.yaml
+[?2004l[6n[?1004h[m[?25hconfigmap/etudiant created
+[?9001l[?1004l[?2004h[20:36:35 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get resourcequota,limitrange[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get resourcequota,limitrange
+[A
+[?2004l[6n[?1004h[m[?25hNAME                         CREATED AT
+limitrange/etudiant-limits   2026-12-23T20:36:02Z
+[?9001l[?1004l[?2004h[20:37:06 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get configmap etudiant[27mkubectl get configmap etudiant
+[?2004l[6n[?1004h[m[?25hNAME       DATA   AGE
+etudiant   3      81s
+[?9001l[?1004l[?2004h[20:37:56 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7m./k8s/02-secret.sh[27m./k8s/02-secret.sh
+[?2004l./k8s/02-secret.sh: line 6: unexpected EOF while looking for matching `''
+[?2004h[20:38:24 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./k8s/02-secret.sh^C[?2004l[?2004h[?2004l
+[?2004h[20:40:05 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./k8s/02-secret.sh
+[?2004l./k8s/02-secret.sh: line 6: unexpected EOF while looking for matching `''
+[?2004h[20:40:09 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./k8s/02-secret.sh
+[?2004l./k8s/02-secret.sh: line 5: unexpected EOF while looking for matching `''
+[?2004h[20:43:17 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ./k8s/02-secret.sh
+[?2004lMot de passe PostgreSQL : 
+[6n[?1004h[m[?25hsecret/db-secret created
+[?9001l[?1004lSecret db-secret créé.
+[?2004h[20:45:05 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get secret db-secret[27mkubectl get secret db-secret
+[?2004l[6n[?1004h[m[?25hNAME        TYPE     DATA   AGE
+db-secret   Opaque   3      20s
+[?9001l[?1004l[?2004h[20:45:25 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl describe resourcequota[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl describe resourcequota, limite range 
+[?2004l[6n[?1004h[m[?25herror: arguments in resource/name form must have a single resource and name
+[?9001l[?1004l[?2004h[20:45:48 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl describe resourcequota, limitrange [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K
+[?2004l[6n[?1004h[m[?25hNo resources found in ex-441262923 namespace.
+[?9001l[?1004l[?2004h[20:45:52 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl describe resourcequota[K[K[K[K[K[K[K[K[K[K[K[K[Klimitranf[Kge
+[?2004l[6n[?1004h[m[?25hName:       etudiant-limits
+Namespace:  ex-441262923
+Type        Resource  Min  Max  Default Request  Default Limit  Max Limit/Request Ratio
+----        --------  ---  ---  ---------------  -------------  -----------------------
+Container   memory    -    -    32Mi             128Mi          -
+Container   cpu       -    -    20m              -              -
+[?9001l[?1004l[?2004h[20:46:06 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get secret db-secret -o yaml[27mkubectl get secret db-secret -o yaml
+[?2004l[6n[?1004h[m[?25hapiVersion: v1
+data:
+  POSTGRES_DB: aXNpXzQ0MTI2MjkyMw==
+  POSTGRES_PASSWORD: TmVqYW1haXNzdXJwYXNzZXJsZW1haXRyZQ==
+  POSTGRES_USER: aXNp
+kind: Secret
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"v1","data":{"POSTGRES_DB":"aXNpXzQ0MTI2MjkyMw==","POSTGRES_PASSWORD":"TmVqYW1ha
+[H
+[32;100HaXNzdXJwYXNzZXJsZW1haXRyZQ==","POSTGRES_USER":"aXNp"},"kind":"Secret","metadata":{"annotations":{},"n
+[H
+[32;100Hname":"db-secret","namespace":"ex-441262923"}}
+  creationTimestamp: "2026-12-23T20:45:05Z"
+  name: db-secret
+  namespace: ex-441262923
+  resourceVersion: "119853"
+  uid: 8d721219-e11e-4a40-b814-a863d07afc66
+type: Opaque
+[?9001l[?1004l[?2004h[20:46:37 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get secret db-secret -o jsonpath='[27m[7m{[27m[7m.data.POSTGRES_DB}' | base64 -d[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get secret db-secret -o jsonpath='{.data.POSTGRES_DB}' | base64 -d
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004lisi_441262923[?2004h[20:46:45 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl get secret db-secret -o jsonpath='{.data.POSTGRES_DB}' | base64 -d
+[?2004l[6n[?1004h[m[?25hisi_441262923[6n[?9001l[?1004l[?2004h[20:46:52 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get secret db-secret -o jsonpath='[27m[7m{[27m[7m.data.POSTGRES_DB}' | base64 -d[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get secret db-secret -o jsonpath='{.data.POSTGRES_DB}' | base64 -d
+[?2004l[6n[?1004h[m[?25hisi_441262923[6n[?9001l[?1004l[?2004h[20:47:15 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ^[[200~git add k8s/01-quota.yaml k8s/02-config.yaml k8s/02-secret.sh
+[?2004lbash: $'\E[200~git': command not found
+[?2004h[20:48:32 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [?5h[?5l~^[[200~git add k8s/01-quota.yaml k8s/02-config.yaml k8s/02-secret.sh[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add k8s/01-quota.yaml k8s/02-conf[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add k8s/01-quota.yaml k8s/02-confi[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add k8s/01-quota.yaml k8s/02-config[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add k8s/01-quota.yaml k8s/02-config.[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add k8s/01-quota.yaml k8s/02-config.y[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add k8s/01-quota.yaml k8s/02-config.yam[2P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l
+
+[?2004l[6n[?1004h[m[?25hwarning: in the working copy of 'k8s/02-secret.sh', LF will be replaced by CRLF the next time Git to
+[H
+[32;100Houches it
+[?9001l[?1004l[?2004h[20:48:42 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mgit commit -m "ex1 : quota, limites, confi[27m[7mg[27m[7muration" [27m
+[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit commit -m "ex1 : quota, limites, configuration"
+[A
+[?2004l[6n[?1004h[m[?25h[develop 322e416] ex1 : quota, limites, configuration
+ 3 files changed, 56 insertions(+)
+ create mode 100644 k8s/01-quota.yaml
+ create mode 100644 k8s/02-config.yaml
+ create mode 100644 k8s/02-secret.sh
+[?9001l[?1004l[?2004h[20:48:54 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mgit push[27mgit push
+[?2004l[6n[?1004h[m[?25hEnumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 1.08 KiB | 276.00 KiB/s, done.
+Total 6 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas:   0% (0/1)[Kremote: Resolving deltas: 100% (1/1), completed with 1 local object.[K
+To https://github.com/precieuxfassinou/devoir-k8s-411-26-2923-ISI.git
+   ba2ce39..322e416  develop -> develop
+[?9001l[?1004l[?2004h[20:49:07 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl set env deploy/api VERSION=2[27mkubectl set env deploy/api VERSION=2
+[?2004l[6n[?1004h[m[?25hError from server (NotFound): deployments.apps "api" not found
+[?9001l[?1004l[?2004h[20:52:01 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl set env deploy/api VERSION=2[27mkubectl set env deploy/api VERSION=2
+[?2004l[6n[?1004h[m[?25hError from server (NotFound): deployments.apps "api" not found
+[?9001l[?1004l[?2004h[20:54:43 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ^C[?2004l[?2004h[?2004l
+[?2004h[20:54:49 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ vlar[K[K[K[K[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5lclear
+[?2004l[H[2J[3J[?2004h[20:55:01 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7msource scripts/params.sh 441262923[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csource scripts/params.sh 441262923
+[A
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004l[6n[?1004h[m[?25h[?9001l[?1004l==== Paramètres personnels — matricule 441262923 ====
+Namespace .............. ex-441262923
+Réplicas de l'API ...... 4
+Limite mémoire API ..... 160Mi
+NodePort front ......... 30523
+NodePort Adminer ....... 31523
+Base PostgreSQL ........ isi_441262923
+Couleur du front ....... seagreen
+Nœud ................... docker-desktop
+Accès aux NodePorts .... http://127.0.0.1:<port>
+[?2004h[20:55:30 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get deployments -n "$NS"[27mkubectl get deployments -n "$NS"
+[?2004l[6n[?1004h[m[?25hNo resources found in ex-441262923 namespace.
+[?9001l[?1004l[?2004h[20:55:45 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mecho "$NS"[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho "$NS"
+[A
+[?2004lex-441262923
+[?2004h[20:55:55 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mecho "$API_REPLICAS"[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho "$API_REPLICAS"
+[A
+[?2004l4
+[?2004h[20:56:03 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ echo "$API_REPLICAS"NS"[K[22@kubectl get deployments -n[C[C[C[C[C[Csource scripts/params.sh 441262923clear[Kkubectl set env deploy/api VERSION=2git push[Kcommit -m "ex1 : quota, limites, configuration"[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cadd k8s/01-quota.yaml k8s/02-config.yaml k8s/02-secret.sh[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C^[[200~git add k8s/01-quota.yaml k8s/02-con[7@fig.yam[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get secret db-secret -o jsonpath='{.data.POSTGRES_DB}' | base64 -d[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[6Pyaml
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[9Pdescribe limitrangeresourcequota, limitrange [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[14Pget secret db-secret
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[10P./k8s/02-secret.shkubectl get configmap etudiantresourcequota,limitrange[1Papply -f k8s/02-config.yaml[1P1-quota[C[C[C[C[C[1@2-config[C[C[C[C[C[1P1-quota[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K1à[K0-api.yaml 
+[?2004l[6n[?1004h[m[?25hservice/api created
+Error from server (BadRequest): error when creating "k8s/10-api.yaml": Deployment in version "v1" cannot be handled as a Deployment: quantities must match the regular expression '^([+-]?[0-9.]+)([eEinumkKMGTP]*[-+]?[0-9]*)$'
+Error from server (BadRequest): error when creating "k8s/10-api.yaml": HorizontalPodAutoscaler in version "v2" cannot be handled as a HorizontalPodAutoscaler: json: cannot unmarshal string into Go struct field HorizontalPodAutoscalerSpec.spec.minReplicas of type int32
+[?9001l[?1004l[?2004h[20:56:45 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl apply -f k8s/10-api.yaml [13Pecho "$API_REPLICAS"NS"[K[22@kubectl get deployments -n[C[C[C[C[C[Csource scripts/params.sh 441262923clear[Kkubectl set env deploy/api VERSION=2
+[?2004l[6n[?1004h[m[?25hError from server (NotFound): deployments.apps "api" not found
+[?9001l[?1004l[?2004h[20:56:54 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7menvsubst < k8s/10-api.yaml | kubectl apply[27m[7m [27m[7m-n "$NS" -f -[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cenvsubst < k8s/10-api.yaml | kubectl apply -n "$NS" -f -
+[?2004l[6n[?1004h[m[?25hdeployment.apps/api created
+service/api unchanged
+horizontalpodautoscaler.autoscaling/api created
+[?9001l[?1004l[?2004h[20:57:37 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get deploy,pods,svc,hpa -n "$NS"[27mkubectl get deploy,pods,svc,hpa -n "$NS"
+[?2004l[6n[?1004h[m[?25hNAME                  READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/api   0/4     4            0           10s
+
+NAME                       READY   STATUS              RESTARTS   AGE
+pod/api-685d5f8f6f-5462j   0/1     ContainerCreating   0          10s
+pod/api-685d5f8f6f-98848   0/1     ContainerCreating   0          10s
+pod/api-685d5f8f6f-gd8cb   0/1     ContainerCreating   0          10s
+pod/api-685d5f8f6f-smsxp   0/1     ContainerCreating   0          10s
+
+NAME          TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/api   ClusterIP   10.105.180.18   <none>        8080/TCP   62s
+
+NAME                                      REFERENCE        TARGETS              MINPODS   MAXPODS   
+[H
+[32;100H REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/api   Deployment/api   cpu: <unknown>/60%   4         6         [H
+[33;110H
+0          10s
+[?9001l[?1004l[?2004h[20:57:47 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout status deployment/api -n "[27m[7m$[27m[7mNS"[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl rollout status deployment/api -n "$NS"
+[?2004l[6n[?1004h[m[?25hWaiting for deployment "api" rollout to finish: 2 of 4 updated replicas are available...
+Waiting for deployment "api" rollout to finish: 3 of 4 updated replicas are available...
+deployment "api" successfully rolled out
+[?9001l[?1004l[?2004h[20:58:04 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ kubectl rollout status deployment/api -n "$NS"
+[?2004l[6n[?1004h[m[?25hdeployment "api" successfully rolled out
+[?9001l[?1004l[?2004h[20:58:08 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ clear
+[?2004l[H[2J[3J[?2004h[20:58:12 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl set env deploy/api VERSION=2[27mkubectl set env deploy/api VERSION=2
+[?2004l[6n[?1004h[m[?25hdeployment.apps/api env updated
+[?9001l[?1004l[?2004h[20:58:31 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl annotate deploy/api --overwrite ku[27m[7mb[27m[7mernetes.io/change-cause="v2 : VERSION=2"[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl annotate deploy/api --overwrite kubernetes.io/change-cause="v2 : VERSION=2"
+[?2004l[6n[?1004h[m[?25hdeployment.apps/api annotated
+[?9001l[?1004l[?2004h[20:59:11 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout status deploy/api[27mkubectl rollout status deploy/api
+[?2004l[6n[?1004h[m[?25hdeployment "api" successfully rolled out
+[?9001l[?1004l[?2004h[20:59:19 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl set image deploy/api api=registry.[27m[7mk[27m[7m8s.io/e2e-test-images/agnhost:2.40-isi[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl set image deploy/api api=registry.k8s.io/e2e-test-images/agnhost:2.40-isi
+[?2004l[6n[?1004h[m[?25hdeployment.apps/api image updated
+[?9001l[?1004l[?2004h[20:59:27 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout status deploy/api --timeou[27m[7mt[27m[7m=60s[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl rollout status deploy/api --timeout=60s
+[?2004l[6n[?1004h[m[?25hWaiting for deployment "api" rollout to finish: 1 out of 4 new replicas have been updated...
+error: timed out waiting for the condition
+[?9001l[?1004l[?2004h[21:00:38 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get pods -l app=api -o wide[27mkubectl get pods -l app=api -o wide
+[?2004l[6n[?1004h[m[?25hNAME                   READY   STATUS             RESTARTS   AGE     IP          NODE             NOMINATED NODE   READINESS GATES
+api-7f7b6f766d-4njz6   1/1     Running            0          2m20s   10.1.1.21   docker-desktop   <none>           <none>
+api-7f7b6f766d-5gf5w   1/1     Running            0          2m29s   10.1.1.18   docker-desktop   <none>           <none>
+api-7f7b6f766d-795n4   1/1     Running            0          2m23s   10.1.1.20   docker-desktop   <none>           <none>
+api-7f7b6f766d-7jcmd   1/1     Running            0          2m26s   10.1.1.19   docker-desktop   <none>           <none>
+api-88859c74-krbqz     0/1     ImagePullBackOff   0          93s     10.1.1.22   docker-desktop   <none>           <none>
+[?9001l[?1004l[?2004h[21:01:00 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout undo deploy/api[27mkubectl rollout undo deploy/api
+[?2004l[6n[?1004h[m[?25hWarning: resource deployments/api was previously managed with 'kubectl apply'. Rolling back will not update the kubectl.kubernetes.io/last-applied-configuration annotation, which may cause unexpected behavior on future 'kubectl apply' operations. Consider using 'kubectl apply' with your previous configuration file instead.
+deployment.apps/api rolled back
+[?9001l[?1004l[?2004h[21:01:23 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout status deploy/api[27mkubectl rollout status deploy/api
+[?2004l[6n[?1004h[m[?25hdeployment "api" successfully rolled out
+[?9001l[?1004l[?2004h[21:01:39 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout history deploy/api[27mkubectl rollout history deploy/api
+[?2004l[6n[?1004h[m[?25hdeployment.apps/api 
+REVISION  CHANGE-CAUSE
+1         v1 : déploiement initial
+3         v2 : VERSION=2
+4         v2 : VERSION=2
+
+[?9001l[?1004l[?2004h[21:01:46 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get pods -l app=api -o jsonpath='{[27m[7m.[27m[7mitems[*].status.qosClass}'[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get pods -l app=api -o jsonpath='{.items[*].status.qosClass}'
+[?2004l[6n[?1004h[m[?25hBurstable Burstable Burstable Burstable[?9001l[?1004l[?2004h[21:02:34 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get deploy,pods -o wide -l app=api[27m [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get deploy,pods -o wide -l app=api [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ki
+[?2004l[6n[?1004h[m[?25hNAME                  READY   UP-TO-DATE   AVAILABLE   AGE     CONTAINERS   IMAGES                  [H
+[33;119H
+                       SELECTOR
+deployment.apps/api   4/4     4            4           8m34s   api          registry.k8s.io/e2e-test
+[H
+[32;100Ht-images/agnhost:2.40   app=api
+
+NAME                       READY   STATUS    RESTARTS   AGE     IP          NODE             NOMINAT
+[H
+[32;100HTED NODE   READINESS GATES
+pod/api-7f7b6f766d-4njz6   1/1     Running   0          7m31s   10.1.1.21   docker-desktop   <none> 
+[H
+[32;100H           <none>
+pod/api-7f7b6f766d-5gf5w   1/1     Running   0          7m40s   10.1.1.18   docker-desktop   <none> 
+[H
+[32;100H           <none>
+pod/api-7f7b6f766d-795n4   1/1     Running   0          7m34s   10.1.1.20   docker-desktop   <none> 
+[H
+[32;100H           <none>
+pod/api-7f7b6f766d-7jcmd   1/1     Running   0          7m37s   10.1.1.19   docker-desktop   <none> 
+[H
+[32;100H 
+[7C   <none>
+[?9001l[?1004l[?2004h[21:06:11 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl set image deploy/api api=registry.[27m[7mk[27m[7m8s.io/e2e-test-images/agnhost:2.40-isi[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl set image deploy/api api=registry.k8s.io/e2e-test-images/agnhost:2.40-isi
+[?2004l[6n[?1004h[m[?25hdeployment.apps/api image updated
+[?9001l[?1004l[?2004h[21:06:43 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout status deploy/api --timeou[27m[7mt[27m[7m=60s[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl rollout status deploy/api --timeout=60s
+[?2004l[6n[?1004h[m[?25hWaiting for deployment "api" rollout to finish: 1 out of 4 new replicas have been updated...
+error: timed out waiting for the condition
+[?9001l[?1004l[?2004h[21:07:50 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get pods -l app=api -o wide[27mkubectl get pods -l app=api -o wide
+[?2004l[6n[?1004h[m[?25hNAME                   READY   STATUS             RESTARTS   AGE     IP          NODE             NO
+[H
+[32;100HOMINATED NODE   READINESS GATES
+api-7f7b6f766d-4njz6   1/1     Running            0          9m18s   10.1.1.21   docker-desktop   <n
+[H
+[32;100Hnone>           <none>
+api-7f7b6f766d-5gf5w   1/1     Running            0          9m27s   10.1.1.18   docker-desktop   <n
+[H
+[32;100Hnone>           <none>
+api-7f7b6f766d-795n4   1/1     Running            0          9m21s   10.1.1.20   docker-desktop   <n
+[H
+[32;100Hnone>           <none>
+api-7f7b6f766d-7jcmd   1/1     Running            0          9m24s   10.1.1.19   docker-desktop   <n
+[H
+[32;100Hnone>           <none>
+api-88859c74-kxz9l     0/1     ImagePullBackOff   0          75s     10.1.1.23   docker-desktop   <n
+[H
+[32;100Hnone>           <none>
+[?9001l[?1004l[?2004h[21:07:58 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout undo deploy/api[27mkubectl rollout undo deploy/api
+[?2004l[6n[?1004h[m[?25hWarning: resource deployments/api was previously managed with 'kubectl apply'. Rolling back will not
+[H
+[32;100Ht update the kubectl.kubernetes.io/last-applied-configuration annotation, which may cause unexpected 
+[H
+[32;100H behavior on future 'kubectl apply' operations. Consider using 'kubectl apply' with your previous con
+[H
+[32;100Hnfiguration file instead.
+deployment.apps/api rolled back
+[?9001l[?1004l[?2004h[21:08:40 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout status deploy/api[27mkubectl rollout status deploy/api
+[?2004l[6n[?1004h[m[?25hdeployment "api" successfully rolled out
+[?9001l[?1004l[?2004h[21:08:47 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout history deploy/api[27mkubectl rollout history deploy/api
+[?2004l[6n[?1004h[m[?25hdeployment.apps/api 
+REVISION  CHANGE-CAUSE
+1         v1 : déploiement initial
+5         v2 : VERSION=2
+6         v2 : VERSION=2
+
+[?9001l[?1004l[?2004h[21:08:54 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get hpa[27mkubectl get hpa
+[?2004l[6n[?1004h[m[?25hNAME   REFERENCE        TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+api    Deployment/api   cpu: 2%/60%   4         6         4          11m
+[?9001l[?1004l[?2004h[21:09:18 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ 
+[7mkubectl top pods[27mkubectl top pods
+[?2004l[6n[?1004h[m[?25hNAME                   CPU(cores)   MEMORY(bytes)   
+api-7f7b6f766d-4njz6   1m           6Mi[13C
+api-7f7b6f766d-5gf5w   1m           6Mi[13C
+api-7f7b6f766d-795n4   1m           6Mi[13C
+api-7f7b6f766d-7jcmd   1m           6Mi[13C
+[?9001l[?1004l[?2004h[21:09:37 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ clear
+[?2004l[H[2J[3J[?2004h[21:12:30 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7menvsubst < k8s/20-front.yaml > /tmp/20-fro[27m[7mn[27m[7mt.yaml[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cenvsubst < k8s/20-front.yaml > /tmp/20-front.yaml
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004l[?2004h[21:16:04 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl apply -n "$NS" -f /tmp/20-front.ya[27m[7mm[27m[7ml[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl apply -n "$NS" -f /tmp/20-front.yaml
+[?2004l[6n[?1004h[m[?25hconfigmap/front-site created
+deployment.apps/front created
+service/front created
+[?9001l[?1004l[?2004h[21:16:11 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get configmap,deploy,svc -n "$NS"[27mkubectl get configmap,deploy,svc -n "$NS"
+[?2004l[6n[?1004h[m[?25hNAME[?25l                         DATA   AGE
+configmap/etudiant           3      39m
+configmap/front-site         2      8s
+configmap/kube-root-ca.crt   1      57m[H
+[14;1HNAME                    READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/api     4/4     4            4           18m
+deployment.apps/front   0/2     2            0           8s[H
+[18;1HNAME            TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)        AGE
+service/api     ClusterIP   10.105.180.18   <none>        8080/TCP       19m
+service/front   NodePort    10.98.23.148    <none>        80:30523/TCP   8s
+[?25h[?9001l[?1004l[?2004h[21:16:19 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout status deployment/front -n[27m[7m [27m[7m"$NS"[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl rollout status deployment/front -n "$NS"
+[?2004l[6n[?1004h[m[?25hdeployment "front" successfully rolled out
+[?9001l[?1004l[?2004h[21:16:26 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get svc front -n "$NS"[27mkubectl get svc front -n "$NS"
+[?2004l[6n[?1004h[m[?25hNAME    TYPE       CLUSTER-IP     EXTERNAL-IP   PORT(S)        AGE
+front   NodePort   10.98.23.148   <none>        80:30523/TCP   33s
+[?9001l[?1004l[?2004h[21:16:44 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ ^C[?2004l[?2004h[?2004l
+[?2004h[21:18:39 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [K[21:18:39 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [K[21:18:39 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mfor i in $(seq 1 8); do[27m
+[7m  curl -s http://$NODE_IP:$NODEPORT_FRONT/api/hostname[27m
+[7m  echo[27m
+[7mdone[27m[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cfor i in $(seq 1 8); do
+  curl -s http://$NODE_IP:$NODEPORT_FRONT/api/hostname
+  echo
+done
+[?2004l[6n[?1004h[m[?25hapi-7f7b6f766d-5gf5w[?9001l[?1004l
+[6n[?1004h[m[?25hapi-7f7b6f766d-7jcmd[?9001l[?1004l
+[6n[?1004h[m[?25hapi-7f7b6f766d-7jcmd[?9001l[?1004l
+[6n[?1004h[m[?25hapi-7f7b6f766d-795n4[?9001l[?1004l
+[6n[?1004h[m[?25hapi-7f7b6f766d-5gf5w[?9001l[?1004l
+[6n[?1004h[m[?25hapi-7f7b6f766d-795n4[?9001l[?1004l
+[6n[?1004h[m[?25hapi-7f7b6f766d-7jcmd[?9001l[?1004l
+[6n[?1004h[m[?25hapi-7f7b6f766d-5gf5w[?9001l[?1004l
+[?2004h[21:21:16 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get pods -n "$NS" -l app=api -o wi[27m[7md[27m[7me[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get pods -n "$NS" -l app=api -o wide
+[?2004l[6n[?1004h[m[?25hNAME                   READY   STATUS    RESTARTS   AGE   IP          NODE             NOMINATED NOD
+[H
+[32;100HDE   READINESS GATES
+api-7f7b6f766d-4njz6   1/1     Running   0          22m   10.1.1.21   docker-desktop   <none>       
+[H
+[32;100H     <none>
+api-7f7b6f766d-5gf5w   1/1     Running   0          22m   10.1.1.18   docker-desktop   <none>       
+[H
+[32;100H     <none>
+api-7f7b6f766d-795n4   1/1     Running   0          22m   10.1.1.20   docker-desktop   <none>       
+[H
+[32;100H     <none>
+api-7f7b6f766d-7jcmd   1/1     Running   0          22m   10.1.1.19   docker-desktop   <none>       
+[H
+[32;100H     <none>
+[?9001l[?1004l[?2004h[21:21:24 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl get endpointslices -n "$NS" -o wid[27m[7me[27m[7m \ [27m
+[7m-l kubernetes.io/service-name=api[27m[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get endpointslices -n "$NS" -o wide \
+-l kubernetes.io/service-name=api
+[?2004l[6n[?1004h[m[?25hNAME        ADDRESSTYPE   PORTS   ENDPOINTS                                   AGE
+api-zmql9   IPv4          8080    10.1.1.18,10.1.1.19,10.1.1.20 + 1 more...   25m
+[?9001l[?1004l[?2004h[21:22:28 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl run dns --rm -it --restart=Never \[27m 
+[7m--image=public.ecr.aws/docker/library/busybox:1.36 \[27m
+[7m-n "$NS" -- nslookup api.$NS.svc.cluster.local[27m[A[A[A[C[C[C[C[C[C[C[C[C[C[C[Ckubectl run dns --rm -it --restart=Never \ 
+--image=public.ecr.aws/docker/library/busybox:1.36 \
+-n "$NS" -- nslookup api.$NS.svc.cluster.local
+[?2004l[6n[?1004h[m[?25hServer:[9C10.96.0.10
+Address:[8C10.96.0.10:53
+
+
+Name:   api.ex-441262923.svc.cluster.local
+Address: 10.105.180.18
+
+pod "dns" deleted from ex-441262923 namespace
+[?9001l[?1004l[?2004h[21:22:41 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7menvsubst < k8s/20-front.yaml > /tmp/20-fro[27m[7mn[27m[7mt.yaml [27m
+[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cenvsubst < k8s/20-front.yaml > /tmp/20-front.yaml
+[A
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004l[?2004h[21:23:55 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl apply -n "$NS" -f /tmp/20-front.ya[27m[7mm[27m[7ml[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl apply -n "$NS" -f /tmp/20-front.yaml
+[?2004l[6n[?1004h[m[?25hconfigmap/front-site configured
+deployment.apps/front unchanged
+service/front unchanged
+[?9001l[?1004l[?2004h[21:24:07 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout restart deploy/front -n "$[27m[7mN[27m[7mS"[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl rollout restart deploy/front -n "$NS"
+[?2004l[6n[?1004h[m[?25hdeployment.apps/front restarted
+[?9001l[?1004l[?2004h[21:24:29 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mkubectl rollout status deploy/front -n "$N[27m[7mS[27m[7m"[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl rollout status deploy/front -n "$NS"
+[?2004l[6n[?1004h[m[?25hdeployment "front" successfully rolled out
+[?9001l[?1004l[?2004h[21:24:36 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ gi [Kt add *
+[?2004l[6n[?1004h[m[?25hwarning: in the working copy of 'preuves/empreinte-s2.txt', LF will be replaced by CRLF the next tim
+[H
+[32;100Hme Git touches it
+[?9001l[?1004l[?2004h[21:25:39 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mgit commit -m "ex3 : front, ConfigMap, Ser[27m[7mv[27m[7mice et DNS"[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit commit -m "ex3 : front, ConfigMap, Service et DNS"
+[?2004l[6n[?1004h[m[?25h[develop 063742a] ex3 : front, ConfigMap, Service et DNS
+ 4 files changed, 199 insertions(+), 13 deletions(-)
+ create mode 100644 k8s/10-api.yaml
+ create mode 100644 k8s/20-front.yaml
+ create mode 100644 preuves/empreinte-s2.txt
+[?9001l[?1004l[?2004h[21:25:49 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ [7mgit push[27mgit push
+[?2004l[6n[?1004h[m[?25hEnumerating objects: 12, done.
+Counting objects: 100% (12/12), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (8/8), 2.62 KiB | 536.00 KiB/s, done.
+Total 8 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas:   0% (0/3)[Kremote: Resolving deltas: 100% (3/3), completed with 3 local objects.[K
+To https://github.com/precieuxfassinou/devoir-k8s-411-26-2923-ISI.git
+   322e416..063742a  develop -> develop
+[?9001l[?1004l[?2004h[21:26:02 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ giy[Kt add +[K)[K*
+[?2004l[6n[?1004h[m[?25h[?9001l[?1004l[?2004h[22:02:18 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ git commit ([K'[K-m ''[K'r'a'p'p'o'r't'
+[?2004l[6n[?1004h[m[?25h[develop 538c597] rapport
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 rapport/rapport-kubernetes-441262923.pdf
+[?9001l[?1004l[?2004h[22:02:31 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ gitp[K[K[K[K[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5lgit push *[K
+[?2004l[6n[?1004h[m[?25hEnumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects:  75% (3/4)Writing objects:  75% (3/4), 1.06 MiB | 785.00 KiB/sWriting objects: 100% (4/4), 1.06 MiB | 785.00 KiB/sWriting objects: 100% (4/4), 1.61 MiB | 948.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas:   0% (0/1)[Kremote: Resolving deltas: 100% (1/1), completed with 1 local object.[K
+To https://github.com/precieuxfassinou/devoir-k8s-411-26-2923-ISI.git
+   063742a..538c597  develop -> develop
+[?9001l[?1004l[?2004h[22:02:55 441262923@PRECIEUX devoir-k8s-411-26-2923-ISI]$ exit
+[?2004lexit
+
+Script done on 2026-12-23 22:02:57+00:00 [COMMAND_EXIT_CODE="0"]
